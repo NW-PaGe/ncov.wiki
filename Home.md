@@ -1,1 +1,1 @@
-Welcome to the ncov wiki!
+This Nextstrain build follows the structure detailed in the [Pathogen Repo Guide](https://github.com/nextstrain/pathogen-repo-guide). This wiki contains specific information that will be useful for adaptations beyond changing the focal state/division. Most adaptation should still be possible by modifying just a few files. This description will focus on those files.
